@@ -1,6 +1,9 @@
-# =========================================
-# DATA SAMPLER
-# =========================================
+from collections import Counter
+import pandas as pd
+import torch
+from torch.utils.data import WeightedRandomSampler
+
+from configs.config import CFG
 
 def get_sampler(df):
     counts = Counter(df["diagnosis"])
