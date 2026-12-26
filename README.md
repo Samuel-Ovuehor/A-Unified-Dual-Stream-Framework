@@ -1,5 +1,3 @@
-This repository is still in progress......
-
 # A Unified Dual-Stream Framework for Heterogeneous and Imbalanced Medical Image Classification
 
 This repository contains the implementation accompanying the paper:
